@@ -1,0 +1,1 @@
+import{t as _}from"./BTVFCUo8.js";import{S as r,B as a,C as l,D as o,z as p,E as n}from"./Bd49LbA7.js";function g(s,t,u,i){var f=s[r];if(a||f!==t||l){var e=_(t);(!a||e!==o(s,"style"))&&(e==null?p(s,"style"):n(s,e)),s[r]=t}return i}export{g as s};

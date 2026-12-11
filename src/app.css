@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+
+@theme {
+	/* Palette: Warm Daylight Paper + Deep Charcoal Ink + Vermilion Ticket Stub */
+	--color-canvas: #faf8f5;
+	--color-surface: #ffffff;
+	--color-surface-subtle: #f3efe8;
+	--color-border: #e5e1d8;
+	--color-border-strong: #d1cbc0;
+	--color-ink: #111318;
+	--color-muted: #5b616e;
+	--color-brand: #e8452c;
+	--color-brand-hover: #c9351e;
+	--color-brand-soft: #fdece9;
+
+	/* Semantic Status Tokens */
+	--color-success: #0f8a5f;
+	--color-success-soft: #e6f6ef;
+	--color-warning: #b86b07;
+	--color-warning-soft: #fef4e2;
+	--color-danger: #c92a2a;
+	--color-danger-soft: #fdeaea;
+
+	/* Typography */
+	--font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+	body {
+		font-family: var(--font-sans);
+		background-color: var(--color-canvas);
+		color: var(--color-ink);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4 {
+		letter-spacing: -0.025em;
+	}
+}
+
+/* Signature visual motif: perforated ticket-stub divider */
+.ticket-divider {
+	border-top: 1.5px dashed var(--color-border-strong);
+	position: relative;
+}
+
+.ticket-divider::before,
+.ticket-divider::after {
+	content: '';
+	position: absolute;
+	top: -9px;
+	width: 16px;
+	height: 16px;
+	border-radius: 9999px;
+	background-color: var(--color-canvas);
+	border: 1px solid var(--color-border);
+}
+
+.ticket-divider::before {
+	left: -9px;
+}
+
+.ticket-divider::after {
+	right: -9px;
+}
